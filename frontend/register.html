@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | VitaCore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-brand">VitaCore • First Aid Learning</div>
+      <h1>Create account</h1>
+      <p>Start learning and track your progress.</p>
+      <form id="register-form">
+        <div>
+          <label for="full_name">Full Name</label>
+          <input id="full_name" name="full_name" type="text" required>
+        </div>
+        <div>
+          <label for="role">I am registering as</label>
+          <select id="role" name="role" required>
+            <option value="user" selected>Student / Learner</option>
+            <option value="instructor">Instructor</option>
+          </select>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required minlength="8">
+        </div>
+        <button type="submit">Register</button>
+      <div id="register-error" class="error" style="display:none;"></div>
+      </form>
+      <div class="auth-footer">Already have an account? <a href="login.html">Login</a></div>
+      <div class="auth-contact">
+        <div>Need help? Contact VitaCore support.</div>
+        <a href="mailto:support@vitacore.com">support@vitacore.com</a>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

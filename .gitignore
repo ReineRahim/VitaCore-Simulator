@@ -1,0 +1,40 @@
+# Node / Electron
+node_modules/
+dist/
+build/
+out/
+.env
+npm-cache/
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# macOS
+.DS_Store
+
+# VS Code
+*.glb
+*.ttc
+*.glb
+*.fbx
+*.rar
+*.exr
+*.ttc
